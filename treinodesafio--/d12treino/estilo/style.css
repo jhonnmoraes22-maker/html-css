@@ -76,15 +76,16 @@ section.imagem{
     color: white;
     background-size: cover;
     background-attachment: fixed;
+    background-position: center center;
 }
 section.imagem > p{
     background-color: rgba(34, 32, 28, 0.37);
 }
 section#img01{
-    background-image: url("../imagens/cozinheiro.jpg");
+    background-image: url("../imagens/002.jpg");
 }
 section#img02{
-    background-image:url("../imagens/flores.jpg");
+    background-image:url("../imagens/004.jpg");
 }
 
 
