@@ -20,6 +20,7 @@
         
         table{
             width: 400px;
+            height: 400px;
             border-collapse: collapse;
         }
 
@@ -27,8 +28,12 @@
         td{
             border: 1px solid black;
             padding: 8px;
+            text-align: left;
+            vertical-align: top;
         }
-
+        td.numero{
+            text-align: right;
+        }
 
         tr.papapa{
             background-image: linear-gradient(to right, var(--cor01), var(--cor02));
@@ -47,7 +52,7 @@
         <tr class="papapa">
             <td>A1</td>
             <td>B1</td>
-            <td>C1</td>
+            <td class="numero">C1</td>
         </tr>
         <tr id="segunda">
             <td>A2</td>
