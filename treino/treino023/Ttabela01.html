@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino de Tabela</title>
+    <style>
+        :root{
+            --cor01:#2A5B39;
+            --cor02:#B1FAC7;
+            --cor03:#76183B;
+            --cor04:#F24464;
+            --cor05:#3474F0;
+            --cor06:#D94004;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        
+        table{
+            width: 400px;
+            border-collapse: collapse;
+        }
+
+
+        td{
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+
+        tr.papapa{
+            background-image: linear-gradient(to right, var(--cor01), var(--cor02));
+        }
+        tr#segunda{
+            background-image: linear-gradient(to right, var(--cor05), var(--cor06));
+        }
+        tr#terceira{
+            background-image: linear-gradient(to right, var(--cor03), var(--cor04));
+        }
+    </style>
+</head>
+<body>
+    <h1>Treinando tabelas simples</h1>
+    <table>
+        <tr class="papapa">
+            <td>A1</td>
+            <td>B1</td>
+            <td>C1</td>
+        </tr>
+        <tr id="segunda">
+            <td>A2</td>
+            <td>B2</td>
+            <td>C2</td>
+        </tr>
+        <tr id="terceira">
+            <td>A3</td>
+            <td>B3</td>
+            <td>C3</td>
+        </tr>
+    </table>
+</body>
+</html>
