@@ -11,18 +11,30 @@
         table{
             width: 500px;
             border-collapse: collapse;
+            position: relative;
+        }
+        caption{
+            font-weight: bold;
+            padding: 10px;
+            font-size: 1.5em;
+            color: aliceblue;
+            background-color: lightblue;
         }
         thead, tfoot{
             background-color: gray;
             color: white;
         }
+        tbody > tr:nth-child(odd){
+            background-color: lightblue;
+        }
+        thead > tr > th{
+            position: sticky;
+            top: -1px;
+            background-color: gray;
+        }
         td, th{
             border: 1px solid black;
             padding: 10px;
-        }
-        tr#goty{
-            background-image: linear-gradient(to right, brown, black);
-            color: white;
         }
         td:nth-child(2){
             text-align: right;
@@ -30,19 +42,20 @@
     </style>
 </head>
 <body>
-    <h1>Horas Jogadas</h1>
+    <h1>Tabela de Jogos</h1>
     <table>
+        <caption>Meus jogos e as Horas Jogadas</caption>
         <thead>
             <tr>
-                <th>Jogos</th>
-                <th>tempo de jogo/H</th>
+                <th scope="col">Jogos</th>
+                <th scope="rol">tempo de jogo/H</th>
             </tr>
         </thead>
 
 
 
         <tbody>
-            <tr id="goty">
+            <tr>
                 <td>Cult of the Lamb</td>
                 <td>105,2</td>
             </tr>
@@ -63,9 +76,15 @@
         
 
         <tfoot>
-            <th>Total de Horas</th>
+            <th scope="row">Total de Horas</th>
             <td>000,0</td>
         </tfoot>
     </table>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque iste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque i <strong>CÚ</strong> ste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque iste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque iste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque iste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam. Ratione, id fugit, neque magni veritatis delectus maxime dolor, nulla sunt obcaecati nostrum magnam odit facilis eaque tempora cumque saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit velit quia non provident tempora eveniet, ullam blanditiis libero labore dolores asperiores reiciendis, fugit exercitationem nulla, nemo excepturi illo doloremque in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, eos nihil. Hic dolores esse incidunt eaque iste optio reprehenderit laboriosam? Eveniet quia a natus consequuntur enim obcaecati necessitatibus tenetur accusamus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, nulla. Saepe nostrum molestiae odio ad expedita cupiditate iusto pariatur unde laborum illum, cum veritatis doloribus non laudantium. Quasi, hic autem!</p>
 </body>
 </html>
