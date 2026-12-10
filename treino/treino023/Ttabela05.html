@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino de Tabela</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        table{
+            border-collapse: collapse;
+        }
+        caption{
+            background-color: rgb(238, 233, 233);
+            padding: 5px;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+            color: aliceblue;
+        }
+        .vermelho{
+            background-color: brown;
+        }
+        .black{
+            background-color: black;
+        }
+        td#Cult{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Treino de Tabelas</h1>
+    <table>
+        <colgroup>
+            <col class="vermelho">
+            <col class="black">
+            <col class="vermelho">
+            <col class="black">
+            <col class="vermelho">
+        </colgroup>
+
+        <caption>Tabelas Coloridas</caption>
+
+        <tr>
+            <th scope="col">Jogos</th>
+            <th scope="col">Tempo</th>
+            <th scope="col">Conquistas</th>
+            <th scope="col">Seila</th>
+            <th scope="col">lapada</th>
+        </tr>
+        <tr>
+            <td id="Cult">Cult of the lamb</td>
+            <td>112,3</td>
+            <td>54/57</td>
+            <td>meh</td>
+            <td>lapada</td>
+        </tr>
+        <tr>
+            <td>NineSowl</td>
+            <td>00,0</td>
+            <td>0/00</td>
+            <td>meh</td>
+            <td>lapada</td>
+        </tr>
+        <tr>
+            <td>Blasphemous</td>
+            <td>4,1</td>
+            <td>0/00</td>
+            <td>meh</td>
+            <td>lapada</td>
+        </tr>
+    </table>
+</body>
+</html>
