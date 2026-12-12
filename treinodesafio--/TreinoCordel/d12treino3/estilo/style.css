@@ -1,11 +1,18 @@
 @charset "UTF-8";
 
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&display=swap');
+
 :root{
     --cor01:#353A8C;
     --cor02:#3457BF;
     --cor03:#435AD9;
     --cor04:#0CB1F2;
     --cor05:#07C7F2;
+
+    --font01: "Cinzel Decorative", serif;
+    --font02: "Crafty Girls", cursive;
 }
 *{
     border: 0px;
@@ -23,10 +30,12 @@ header h1{
     padding-top: 50px;
     font-variant: small-caps;
     font-size: 8vw;
+    font-family: var(--font01);
 }
 header p{
     padding-bottom: 50px;
     font-weight: bold;
+    font-family: var(--font02);
 }
 a{
     color: white;
@@ -45,6 +54,7 @@ section{
     font-weight: bold;
 }
 section > p{
+    font-family: var(--font02);
     width: 400px;
     text-align: center;
     text-shadow: 1px 8px 11px rgba(0, 0, 0, 0.568);
