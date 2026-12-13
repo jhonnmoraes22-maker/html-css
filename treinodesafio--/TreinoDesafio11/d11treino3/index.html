@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino de imagen centralizada</title>
+    <style>
+        body{
+            height: 97vh;
+            background: black url("imagens/noite.webp") center center fixed;
+            background-size: cover;
+            position: relative;
+        }
+        #img{
+            position: absolute;
+            height: 350px;
+            width: 350px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            transform-origin: center center;
+            transition: 0.3s;
+        }
+        #img:hover{
+            transform: translate(-50%, -50%) scale(1.5);
+        }
+    </style>
+</head>
+<body>
+    <img src="imagens/astronauta.png" alt="lua" id="img">
+</body>
+</html>
