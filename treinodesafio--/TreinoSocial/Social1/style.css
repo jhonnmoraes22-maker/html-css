@@ -1,1 +1,33 @@
 @charset "UTF-8";
+
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+html, body {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+body{
+    background: url("imagens/tela-fundo.jpg") center center no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+main {
+    position: relative;
+    height: 100vh;
+}
+
+section#celular{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 512px;
+    width: 512px;
+
+    background:  url("imagens/foto-celular.webp") no-repeat;
+}
