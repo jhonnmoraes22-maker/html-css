@@ -31,3 +31,12 @@ section#celular{
 
     background:  url("imagens/foto-celular.webp") no-repeat;
 }
+
+iframe#tela{
+    border-radius: 3px;
+    position: relative;
+    top: 74px;
+    left: 154px;
+    height: 364px;
+    width: 204px;
+}
