@@ -29,7 +29,7 @@ section#celular{
     height: 512px;
     width: 512px;
 
-    background:  url("imagens/foto-celular.webp") no-repeat;
+    background:  url("imagens/tela-celular.webp") no-repeat;
 }
 
 iframe#tela{
@@ -39,4 +39,21 @@ iframe#tela{
     left: 154px;
     height: 364px;
     width: 204px;
+}
+section#aplicativos {
+    text-align: right;
+}
+section#aplicativos img{
+    width: 60px;
+    margin: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.470);
+    border-radius: 40%;
+    box-sizing: border-box;
+    
+}
+section#aplicativos img:hover{
+    border: 2px solid white;
+    transform: scale(1.2);
+    transition: transform 0.3s;
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.470);
 }
