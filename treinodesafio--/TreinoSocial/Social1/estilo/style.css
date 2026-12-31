@@ -11,7 +11,7 @@ html, body {
     background-color: black;
 }
 body{
-    background: url("imagens/tela-fundo.jpg") center center no-repeat;
+    background: url("../imagens/tela-fundo.jpg") center center no-repeat;
     background-attachment: fixed;
     background-size: cover;
 }
@@ -29,7 +29,7 @@ section#celular{
     height: 512px;
     width: 512px;
 
-    background:  url("imagens/tela-celular.webp") no-repeat;
+    background:  url("../imagens/tela-celular.webp") no-repeat;
 }
 
 iframe#tela{
